@@ -10,7 +10,6 @@ Um estudante acabou de passar para uma faculdade longe e quer se mudar para pert
 
 Primeiro o cliente se cadastra no site, colocando informações pessoais como nome, idade, profissão, email e cpf, juntamente com o que quer encontrar numa casa: local, valor a ser dividido, quantidade dos quartos, tamanho do local, etc. Efetuado o cadastro e feito o login, o sistema encontra pessoas compatíveis com as suas exigências e conecta com um chat para começar a conversar e ver se vão dividir uma casa ou não.
 
-## Entidades: 
+## Entidades: Usuários
 
-* Usuários
 ![Screenshot_207](https://user-images.githubusercontent.com/66563631/127236622-10c4747d-6834-4b05-a9cb-8f6729cef09a.png)
