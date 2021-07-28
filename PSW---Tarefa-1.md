@@ -13,3 +13,4 @@ Primeiro o cliente se cadastra no site, colocando informações pessoais como no
 ## Entidades: Usuários
 
 ![Screenshot_207](https://user-images.githubusercontent.com/66563631/127236622-10c4747d-6834-4b05-a9cb-8f6729cef09a.png)
+total de casos de uso: 
