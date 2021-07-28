@@ -1,10 +1,10 @@
-## Encontre alguém
+# Alquiler
 
 Um site que liga pessoas que querem dividir um apartamento numa determinada região. O software vai pegar as informações do usuário, o que ele procura numa casa/apartamento e mostrar pessoas compatíveis.
 
 ## Business case simplificado
 
-Um estudante acabou de passar para uma faculdade longe e quer se mudar para perto, porém não tem dinheiro para bancar um aluguel sozinho. Normalmente ele iria procurar em grupos da faculdade locais para achar pessoas na mesma situação para conseguir dividir o valor do aluguel ou até mesmo esperar a faculdade começar para só depois achar alguém e aí começar a procurar um local. O sistema Alquiler facilita esse primeiro contato com pessoas que buscam companheiros para dividir um local. Eles não precisam se conhecer nem estar na mesma faculdade, como citado no exemplo, apenas precisam se cadastrar, colocar seus interesses e restrições (como por exemplo o mínimo e o máximo que querem pagar), o local e encontra pessoas compatíveis para procurarem juntos uma casa.
+Um estudante acabou de passar para uma faculdade longe e quer se mudar para perto, porém não tem dinheiro para bancar um aluguel sozinho. Normalmente ele iria procurar em grupos da faculdade locais para achar pessoas na mesma situação para conseguir dividir o valor do aluguel ou até mesmo esperar a faculdade começar para só depois achar alguém e aí começar a procurar um local. O sistema **Alquiler** facilita esse primeiro contato com pessoas que buscam companheiros para dividir um local. Eles não precisam se conhecer nem estar na mesma faculdade, como citado no exemplo, apenas precisam se cadastrar, colocar seus interesses e restrições (como por exemplo o mínimo e o máximo que querem pagar), o local e encontra pessoas compatíveis para procurarem juntos uma casa.
 
 ## Processo de negócio principal
 
