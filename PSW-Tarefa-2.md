@@ -28,15 +28,15 @@ Editar perfil|X|X
 Trocar senha|X|X
 Ver perfil|X|X
 Deletar perfil|X|X
-Adicionar residencia|0|X
-Editar residencia|0|X
+Adicionar residencia||X
+Editar residencia||X
 Ver residencia|X|X
-Deletar residencia|0|X
-Criar grupo|X|0
-Adicionar membro ao grupo|X|0
+Deletar residencia||X
+Criar grupo|X|
+Adicionar membro ao grupo|X|
 Sair do grupo|X|X
 Deletar grupo|X|X
 Criar chat|X| 
 Enviar mensagem|X|X
 Receber mensagem|X|X
-Deletar chat|X|0
+Deletar chat|X|
