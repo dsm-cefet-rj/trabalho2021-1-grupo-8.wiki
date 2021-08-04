@@ -44,5 +44,6 @@ Deletar chat|X|
 ## Priorização dos Requisitos
 1. Manter usuário
 2. Manter Residencia
-3. Criar chat
-4. Criar grupo de interesse
+3. Criar match
+4. Criar chat
+5. Criar grupo de interesse
