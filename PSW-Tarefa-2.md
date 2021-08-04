@@ -42,7 +42,7 @@ Receber mensagem|X|X
 Deletar chat|X|
 
 ## Priorização dos Requisitos
-1 - Manter usuário;
-2 - Manter Residencia;
-3 - Criar chat;
-4 - Criar grupo de interesse;
+1. Manter usuário
+2. Manter Residencia
+3. Criar chat
+4. Criar grupo de interesse
