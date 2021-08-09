@@ -41,7 +41,7 @@ Após definido as receitas e despesas e o fluxo de caixa, foi calculado o VPL, q
 
 ## Índice Benefício-Custo(IBC): 
 
-Iremos obter um IBC de 0,65, sendo assim, tornando o projeto inviável.
+* Iremos obter um IBC de 0,65, sendo assim, tornando o projeto inviável.
 
 
 
