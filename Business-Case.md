@@ -21,6 +21,8 @@
 
 ### Receita: 
 
+Planilha contendo o VPL completo [aqui](https://docs.google.com/spreadsheets/d/1qnpQqBkwfe9oEhMhopoPa2vv435ZB3E5LZk66WhB-j0/edit#gid=367668457)
+
 * Com base neste [artigo](https://www.cursodegoogleadsense.com.br/quanto-o-adsense-paga-por-clique/) o Google Ads, paga cerca 10,20 reais a cada mil anúncios visualizados e 1,00  real a cada clique em seu anúncio. 
 
 ### Despesas:
