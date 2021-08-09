@@ -21,9 +21,10 @@
 
 ### Receita: 
 
-Planilha contendo o VPL completo [aqui](https://docs.google.com/spreadsheets/d/1qnpQqBkwfe9oEhMhopoPa2vv435ZB3E5LZk66WhB-j0/edit#gid=367668457)
+Planilha contendo o VPL completo [aqui](https://docs.google.com/spreadsheets/d/1itJkiGn-_I8Oj-Jf_kK8wu4rA5Q8Z1zA2bh2twID4MM/edit#gid=88561590)
 
 * Com base neste [artigo](https://www.cursodegoogleadsense.com.br/quanto-o-adsense-paga-por-clique/) o Google Ads, paga cerca 10,20 reais a cada mil anúncios visualizados e 1,00  real a cada clique em seu anúncio. 
+* Será cobrado uma mensalidade R$ 30,00 por locador. 
 
 ### Despesas:
 
@@ -41,7 +42,7 @@ Após definido as receitas e despesas e o fluxo de caixa, foi calculado o VPL, q
 
 ## Índice Benefício-Custo(IBC): 
 
-* Iremos obter um IBC de 1,45, sendo assim, tornando o projeto viável.
+* Iremos obter um IBC de 1,45, tornando o projeto viável.
 
 
 
