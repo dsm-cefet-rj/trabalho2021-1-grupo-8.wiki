@@ -36,7 +36,7 @@ Após definido as receitas e despesas e o fluxo de caixa, foi calculado o VPL, q
 
 ## Período de retorno:
 
-* De acordo com o fluxo de caixa, o investimento não terá nenhum tipo de retorno em 24 meses. Tendo um prejuízo de de cerca de R$ 371.000,00. 
+* De acordo com o fluxo de caixa, o investimento não terá nenhum tipo de retorno (payback) em 24 meses. Tendo um prejuízo de de cerca de R$ 371.000,00. 
 
 
 ## Índice Benefício-Custo(IBC): 
