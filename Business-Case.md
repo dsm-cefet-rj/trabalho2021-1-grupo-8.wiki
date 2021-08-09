@@ -1,4 +1,4 @@
-# ****Alquiler
+# Alquiler
 
 * Objetivo: Conectar pessoas que buscam disponibilidade em apartamentos para dividir, através da compatibilidade das informações dos usuários. 
 
