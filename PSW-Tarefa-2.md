@@ -42,8 +42,10 @@ Receber mensagem|X|X
 Deletar chat|X|
 
 ## Priorização dos Requisitos
-1. Manter usuário
-2. Manter Residencia
-3. Criar match
+1. Criação de usuário
+2. Ver residencia
+3. match
 4. Criar chat
 5. Criar grupo de interesse
+6. Finalizar crud da residencia
+7. Finalizar crud do usuario
