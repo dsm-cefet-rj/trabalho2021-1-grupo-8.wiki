@@ -1,3 +1,3 @@
 # WPS (EAP) 
 
-![EAP](EAP.png)
+![EAP.png](EAP)
