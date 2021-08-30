@@ -1,3 +1,6 @@
+Planilha com os dados [aqui](https://docs.google.com/spreadsheets/d/1zp0XqgA4aM2iskgLE3EP245BtDpB3BLT-IJIYhgbnu4/edit?usp=sharing)
+
+
 # Orçamento
 
 
