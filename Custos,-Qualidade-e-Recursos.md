@@ -1,6 +1,6 @@
 # Orçamento
 
-[https://docs.google.com/spreadsheets/d/1QTguZ4c_PrpdqyjMw-y9tC1mruwo1_kq-lr0Muwpsp8/edit#gid=580168486](clique aqui)
+
 
 # Gerenciamento de Qualidade
 
