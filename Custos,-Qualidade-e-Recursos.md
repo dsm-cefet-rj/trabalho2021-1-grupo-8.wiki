@@ -2,8 +2,7 @@ Planilha com os dados [aqui](https://docs.google.com/spreadsheets/d/1UbGhll6RMTP
 
 
 # Orçamento
-[![4.png](https://imagensbrasil.org/images/2021/08/30/4.png)](https://imagensbrasil.org/image/2CdbW)
-
+[![5.png](https://imagensbrasil.org/images/2021/08/30/5.png)](https://imagensbrasil.org/image/2CEp6)
 
 
 # Gerenciamento de Qualidade
