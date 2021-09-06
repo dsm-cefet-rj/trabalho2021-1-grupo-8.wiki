@@ -11,4 +11,4 @@
 ![quali.png](https://imagensbrasil.org/image/6QBi7)
 
 # Análise Quantitativa
-[![quanti.png](https://imagensbrasil.org/images/2021/09/06/quanti.png)](https://imagensbrasil.org/image/6Q3ua)
+[![quanti814f89697d1c319d.png](https://imagensbrasil.org/images/2021/09/06/quanti814f89697d1c319d.png)](https://imagensbrasil.org/image/6QFzb)
