@@ -1,14 +1,14 @@
 # Comunicação
-[![comunicacao.png](https://imagensbrasil.org/images/2021/09/06/comunicacao.png)](https://imagensbrasil.org/image/6QirV)
+[![comunicacaob2fc766eda9ede7e.png](https://imagensbrasil.org/images/2021/09/06/comunicacaob2fc766eda9ede7e.png)](https://imagensbrasil.org/image/6QXhL)
 
 # Probabilidade e Impacto
-[![prob-e-impct.png](https://imagensbrasil.org/images/2021/09/06/prob-e-impct.png)](https://imagensbrasil.org/image/6Qnvs)
+[![prob-e-impct005b3554b930349b.png](https://imagensbrasil.org/images/2021/09/06/prob-e-impct005b3554b930349b.png)](https://imagensbrasil.org/image/6QttW)
 
 # EAR
-[![ear.png](https://imagensbrasil.org/images/2021/09/06/ear.png)](https://imagensbrasil.org/image/6Qe7o)
+[![eare232dc10d09c4eff.png](https://imagensbrasil.org/images/2021/09/06/eare232dc10d09c4eff.png)](https://imagensbrasil.org/image/6QdNI)
 
 # Análise Qualitativa
-[![Captura-de-Tela-2021-09-06-as-17.49.03.png](https://imagensbrasil.org/images/2021/09/06/Captura-de-Tela-2021-09-06-as-17.49.03.png)](https://imagensbrasil.org/image/6QBi7)
+[![quali6bdd710d58a6ff65.png](https://imagensbrasil.org/images/2021/09/06/quali6bdd710d58a6ff65.png)](https://imagensbrasil.org/image/6Q8rA)
 
 # Análise Quantitativa
-[![quanti814f89697d1c319d.png](https://imagensbrasil.org/images/2021/09/06/quanti814f89697d1c319d.png)](https://imagensbrasil.org/image/6QFzb)
+[![quanti0802eace793b9981.png](https://imagensbrasil.org/images/2021/09/06/quanti0802eace793b9981.png)](https://imagensbrasil.org/image/6QE46)
