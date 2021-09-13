@@ -10,7 +10,7 @@
 [![Captura-de-Tela-2021-09-13-as-16.18.02.png](https://imagensbrasil.org/images/2021/09/13/Captura-de-Tela-2021-09-13-as-16.18.02.png)](https://imagensbrasil.org/image/6IFV4)
 
 # Análise Qualitativa
-[![Captura-de-Tela-2021-09-06-as-18.12.19.png](https://imagensbrasil.org/images/2021/09/06/Captura-de-Tela-2021-09-06-as-18.12.19.png)](https://imagensbrasil.org/image/6QH7y)
+[![Captura-de-Tela-2021-09-13-as-16.18.59.png](https://imagensbrasil.org/images/2021/09/13/Captura-de-Tela-2021-09-13-as-16.18.59.png)](https://imagensbrasil.org/image/6IXda)
 
 # Análise Quantitativa
 [![quanti0802eace793b9981.png](https://imagensbrasil.org/images/2021/09/06/quanti0802eace793b9981.png)](https://imagensbrasil.org/image/6QE46)
