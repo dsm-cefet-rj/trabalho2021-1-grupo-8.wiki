@@ -7,7 +7,7 @@
 [![prob-e-impct10a4f9deddfe9d77.png](https://imagensbrasil.org/images/2021/09/06/prob-e-impct10a4f9deddfe9d77.png)](https://imagensbrasil.org/image/6QMlH)
 
 # EAR
-[![eare232dc10d09c4eff.png](https://imagensbrasil.org/images/2021/09/06/eare232dc10d09c4eff.png)](https://imagensbrasil.org/image/6QdNI)
+[![Captura-de-Tela-2021-09-13-as-16.18.02.png](https://imagensbrasil.org/images/2021/09/13/Captura-de-Tela-2021-09-13-as-16.18.02.png)](https://imagensbrasil.org/image/6IFV4)
 
 # Análise Qualitativa
 [![Captura-de-Tela-2021-09-06-as-18.12.19.png](https://imagensbrasil.org/images/2021/09/06/Captura-de-Tela-2021-09-06-as-18.12.19.png)](https://imagensbrasil.org/image/6QH7y)
