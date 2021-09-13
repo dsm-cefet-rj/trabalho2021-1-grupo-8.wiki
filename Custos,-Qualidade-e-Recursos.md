@@ -15,7 +15,7 @@ Incentivar os membros do projeto a desenvolverem novas habilidades.
 Manter os funcionários estimulados e focados no processo de desenvolvimento
  Além disso, é necessário que os Desenvolvedores criem códigos limpos e comentados, facilitando o desenvolvimento coletivo e na manutenção do mesmo após sua conclusão
 
-# Inspeções
+# Verificação
 Após cada semana será verificado tudo que foi desenvolvido e será analisado o cumprimento das metas estipuladas para não existir problemas com a data de entrega do projeto.
 
 # Testes
