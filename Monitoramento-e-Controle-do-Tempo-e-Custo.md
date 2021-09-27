@@ -2,4 +2,4 @@ Dados completos [aqui](https://docs.google.com/spreadsheets/d/1meaBesKUf8IHixFBs
 
 [![Captura-de-Tela-2021-09-27-as-17.32.00.png](https://imagensbrasil.org/images/2021/09/27/Captura-de-Tela-2021-09-27-as-17.32.00.png)](https://imagensbrasil.org/image/6yFxN)
 
-[![Captura-de-Tela-2021-09-27-as-18.09.51.png](https://imagensbrasil.org/images/2021/09/27/Captura-de-Tela-2021-09-27-as-18.09.51.png)](https://imagensbrasil.org/image/6yXER)
+[![Captura-de-Tela-2021-09-27-as-18.37.35.png](https://imagensbrasil.org/images/2021/09/27/Captura-de-Tela-2021-09-27-as-18.37.35.png)](https://imagensbrasil.org/image/6yo1t)
