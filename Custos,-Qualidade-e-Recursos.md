@@ -23,19 +23,19 @@ Após cada semana será verificado tudo que foi desenvolvido e será analisado o
 Haverá a execução de testes  para detectar problemas que possam prejudicar os interesses das partes interessadas. Normalmente os testes serão feitos depois de cada processo ser entregue, com o objetivo de prevenir algum erro futuro no código ou no projeto final. Depois do projeto final estar pronto, será realizada a última fase de testes, onde possíveis erros serão corrigidos.
 
 # Evidências
-* Home
+### Home
 Tela se encontra ok, já que não está relacionada ao funcionamento do backend.
 [![tela1.png](https://imagensbrasil.org/images/2021/10/18/tela1.png)](https://imagensbrasil.org/image/i3aiz)
 
-* Tela de Cadastro de Usuário
+### Tela de Cadastro de Usuário
 Ao cadastrar o usuário, servidor retorna erro, impossibilitando o registro no banco de dados.
 [![cadastro.jpg](https://imagensbrasil.org/images/2021/10/18/cadastro.jpg)](https://imagensbrasil.org/image/i3mhg)
 
-* Tela de Imóveis
+###  Tela de Imóveis
 Não exibe os imóveis porque a autenticação não está funcionando.
 [![imoveis.png](https://imagensbrasil.org/images/2021/10/18/imoveis.png)](https://imagensbrasil.org/image/i3sNE)
 
-* Tela de Chat
+###  Tela de Chat
 Redireciona corretamente ao clicar no ícone do chat, porém o envio de mensagens não está funcionando.
 [![chat.png](https://imagensbrasil.org/images/2021/10/18/chat.png)](https://imagensbrasil.org/image/i3h74)
 
