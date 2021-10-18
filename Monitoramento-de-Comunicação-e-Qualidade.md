@@ -17,11 +17,7 @@ O plano de comunicação ocorreu como o planejado.
 # Plano de Qualidade
 [Plano de Qualidade](https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-8/wiki/Custos,-Qualidade-e-Recursos#gerenciamento-de-qualidade)
 
-O plano de qualidade foi comprometido, pois algumas etapas do projeto sofreram atrasos, então nem todas as metas foram cumpridas, porém os códigos  foram entregues limpos e comentados facilitando o trabalho dos gerentes de projeto e dos outros desenvolvedores.
 
-# Testes
-
-Toda semana foram feitos testes para a constatação de bugs e problemas no projeto. As verificações aconteceram semanalmente constatando atrasos no projeto na parte de back-end.
 
 
 
